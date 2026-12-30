@@ -1,0 +1,35 @@
+
+# Private datasets
+/data/
+*.parquet
+*.pkl
+*.joblib
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Local IDE and operating system files
+.idea/
+.vscode/
+.DS_Store
+
+# Publish only intended research outputs
+/results/*
+!/results/maps/
+!/results/summary/
+
+/results/maps/*
+!/results/maps/houston_corridor_risk.geojson
+!/results/maps/houston_traffic_explorer.html
+
+/results/summary/*
+!/results/summary/research_summary.md

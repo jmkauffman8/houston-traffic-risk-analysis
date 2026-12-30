@@ -1,0 +1,45 @@
+# Core data processing
+numpy
+pandas
+polars
+pyarrow
+duckdb
+openpyxl
+
+# Statistical analysis
+scipy
+statsmodels
+scikit-learn
+lifelines
+
+# Machine learning
+xgboost
+lightgbm
+shap
+
+# Geospatial analysis
+geopandas
+shapely
+pyproj
+pyogrio
+osmnx
+networkx
+h3
+libpysal
+esda
+
+# Visualization
+matplotlib
+seaborn
+plotly
+folium
+contextily
+
+# Data acquisition
+requests
+tqdm
+
+# Notebook environment
+jupyter
+ipykernel
+pyzipper
